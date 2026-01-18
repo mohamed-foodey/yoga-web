@@ -1,0 +1,419 @@
+@import url('https://fonts.googleapis.com/css2?family=Anybody:ital,wght@0,100..900;1,100..900&family=Heebo:wght@100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color:#dfdfd8 ;
+    font-family: "Anybody", sans-serif;
+}
+.container {
+    width: min(90%, 1200px);
+    margin-inline: auto;
+}
+
+img{
+    max-width: 100%;
+}
+header{
+    position: sticky;
+    width: 100%;
+    background-color: #fafaf6;
+    height: 72px;
+    top: 0;
+}
+.desktop-menu{
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:10px;
+
+}
+.menus-link{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.menus-link li a{
+    text-decoration: none;
+    color: #2b2b2b;
+    font-weight: 500;
+    font-size: 20px;
+}
+.menus-link li a:hover{
+    color: #5f6ad4;
+}
+.menus-link h1{
+    font-size: 25px;
+    font-weight: 700;
+}
+.humburger{
+    display: none;
+}
+.mobile-menu{
+    display: none;
+}
+.mobile-menu-actions{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 80%;
+}
+.btn-primary, .btn-secondary{
+    display: inline-block;
+    background-color: #5f6ad4;
+    color: white;
+    padding:  20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 5px;
+    text-align: center;
+    font-size: 1.25rem;
+    
+
+}
+.btn-secondary{
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+}
+.hero{
+    height:calc(100vh - 72px); 
+    background: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),
+    url('https://mobirise.com/extensions/retreatm5/outdoor-yoga-classes/assets/images/pexels-min-an-1234035.jpg') bottom/cover no-repeat;
+    display: flex;
+}
+.hero .container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    gap: 16px;
+}
+.hero h1{
+    font-size: 5rem;
+    font-weight: 400;
+    text-transform: uppercase;
+    text-align: center;
+}
+.btn{
+    padding: 0.9375rem 3.75rem;
+    font-size: 1.25rem;
+    background-color: #5f6ad4;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+.btn:hover{
+    background-color: #fafaf6;
+    color: #2b2b2b;
+}
+.yoga{
+   
+    background:linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),
+     url(' https://mobirise.com/extensions/retreatm5/outdoor-yoga-classes/assets/images/pexels-lucas-pezeta-2121066.jpg') top/cover no-repeat;
+     margin-top: 6rem;
+     border-radius: 25px;
+     display: flex;
+     align-items:flex-end;
+     /* text-align: center; */
+     
+    height: 90vh;
+
+}
+.yoga .contact{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    max-width: 728px;
+    margin-inline: auto; 
+    margin-bottom: 7rem;
+    gap:10px
+
+    
+   
+}
+.yoga .contact h1{
+    font-size: 3.125rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-align: center;
+   
+}
+.yoga .contact p{
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-align: center;
+    /* margin-bottom: 2rem; */
+}
+.info-boxs{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-block: 6rem;
+}
+.box{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+    
+}
+.box img{
+    /* width: 100%; */
+    border-radius: 15px;
+}
+.box h1{
+    font-size: 1.5625rem;
+    color:#2b2b2b;
+}
+.box p{
+    font-size: 1.25rem;
+    color:#646464 ; 
+}
+
+.perfect-condition{
+    height: 438px;
+    background-color: aqua;
+    background:linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),
+     url('https://mobirise.com/extensions/retreatm5/outdoor-yoga-classes/assets/images/pexels-andrea-piacquadio-3779750.jpeg') center/cover no-repeat;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     padding-block: 2rem;
+     background-attachment: fixed;
+    
+}
+.perfect-condition h2{
+    color:#2a2a2a;
+    font-size: 3.125rem;
+    font-weight: 400;
+    /* text-transform: uppercase; */
+    margin-bottom: 2rem;
+   
+}
+.perfect-condition p{
+    color:#2a2a2a;
+    font-size: 1.25rem;
+    font-weight: 400;
+    
+    
+}
+.life-yoga{
+    max-width: 1300px;
+    margin-block: 2rem;
+    text-align: center;
+    margin-inline: auto;
+    padding: 10px;
+}
+.life-yoga h1{
+    margin-top: 1rem;
+    font-size: 3.125rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-align: center;
+    color:#2b2b2b
+    
+}
+.life-yoga img{
+    width: 100%;
+    margin-top: 1rem;
+    border-radius: 15px;
+    margin-bottom: 5rem;
+    
+}
+.blog-posts{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 25px;
+    margin-block: 2rem;
+    padding-block: 20px;
+    margin-bottom: 6rem;
+}
+.post{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+.post img{
+    height: 300px;
+    border-radius: 15px;
+}
+.post h2{
+    font-size: 25px;
+    color:#2b2b2b;
+    /* margin-top: 25px; */
+    line-height: 25px;
+    font-weight: 400;
+}
+.post p{
+    font-size: 18px;
+    color:#646464 ;
+    line-height: 20px;
+    font-weight: 400;
+}
+.container h1{
+    margin-top: 2.5rem;
+    text-align: center;
+    line-height: 50px;
+    font-weight: 400;
+    font-size: 50px;
+}
+.yoga-classes{
+    height: 355.18px;
+    background-color: aqua;
+    background:linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),
+     url('https://mobirise.com/extensions/retreatm5/outdoor-yoga-classes/assets/images/pexels-lucas-pezeta-2985098.jpg') center/cover no-repeat;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     padding-block: 5rem;
+     margin-block: 5rem;
+   
+}
+.yoga-box{
+    height: 50%;
+    border-radius: 10px;
+    border: 2px solid #5f6ad4;
+    background-color: #dfdfd8;
+    columns: #2a2a2a;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+
+}
+footer{
+    background-color: #2b2b2b;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    font-size: 1.25rem;
+}
+
+
+
+
+
+@media(max-width:768px){
+    .desktop-menu{
+        display: none;
+    }
+    i{
+        z-index: 11111;
+    }
+    header{
+        height: 0;
+    }
+    .humburger{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #5f6ad4;
+        color:white;
+        width: 50px;
+        height: 50px;
+        position: absolute;
+        top:8%;
+        right: 5%;
+        border-radius: 50%;
+        font-size: 30px;
+        cursor: pointer;
+    }
+    .mobile-menu{
+        display: flex;
+        justify-content: center;
+        position: fixed;
+        background-color: #2b2b2b;
+        color: white;
+        inset: 0 0 0 0;
+        transform: translateX(0%);
+        transition: transform 0.8s ease-in-out;
+    }
+    .mobile-menu[data-visible="false"]{
+        transform: translateX(100%);
+        
+    }
+    .humburger i[data-visible="true"]{
+        display: block;
+    }
+    .humburger i[data-visible="false"]{
+        display: none;
+    }
+    .mobile-menu .navigation{
+        margin-top: 4rem;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        gap: 2.7rem;
+        width: 100%;
+        
+    }
+    .mobile-menu .navigation .menus-link{
+        display: flex;
+        flex-direction: column;
+         justify-content: center;
+        align-items: center;
+        gap: 30px;
+
+    }.mobile-menu h1{
+        font-size: 37px;
+        border-bottom: 1px solid white;
+        padding: 8px;
+    }
+     .menus-link li a{
+        color: white;
+     }
+     .hero{
+        height:100vh;
+     }
+     .hero h1{
+        font-size: 3.0625rem;
+     }
+     .yoga .contact h1{
+        font-size: 34px;
+     }
+     .yoga .contact p{
+        font-size: 21px;
+     }
+     .yoga .contact {
+        margin-bottom: 3rem;
+        padding: 0 10px;
+     }
+     .info-boxs{
+        grid-template-columns: 1fr;
+        gap: 40px;
+        
+     }
+    .perfect-condition h2{
+        font-size: 2.125rem;
+    }
+    .perfect-condition p{
+        font-size: 1.125rem;
+    }
+    .life-yoga h1{
+        font-size: 2.125rem;
+    }
+    .blog-posts{
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    .yoga-box{
+        flex-direction: column;
+        height: auto;
+        gap: 20px;
+    }
+    .yoga-box h2{
+        font-size: 1.3125rem;
+        font-weight: 400;
+        padding: 1rem;
+
+    }
+
+}
